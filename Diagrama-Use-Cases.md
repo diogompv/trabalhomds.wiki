@@ -1,5 +1,6 @@
 
-![Alt text](https://github.com/user-attachments/assets/1c59aadd-52f8-4269-9bf2-24a714a4ee60)
+
+![Alt text](https://github.com/user-attachments/assets/46c90c20-cfca-4d84-b324-8060c756ab3a)
 
 
 
@@ -13,11 +14,18 @@
   3. Gestor opta por criar, editar ou remover um quarto.  
   4. Sistema apresenta formulário para cadastro/edição de quarto (capacidade, tipo de vista, etc.).  
   5. Gestor preenche o formulário e confirma a ação.  
-  6. Sistema atualiza a lista de quartos e exibe mensagem de sucesso.  
+  6. Sistema atualiza a lista de quartos. 
+
+- **3a: Remoção do Quarto**  
+    1. O gestor seleciona um quarto existente.  
+    2. O gestor confirma a remoção do quarto.  
+    3. O sistema remove o quarto da base de dados.  
+    4. O sistema confirma a remoção do quarto.  
+ 
 
 ## 2. Gerenciar Reservas
-- **Ator Principal:** Gestor, Funcionário, Hóspede  
-- **Cenário de Sucesso Principal:**  
+- **Ator Principal:** Gestor, Funcionário.
+- **Cenário de Sucesso Principal:**
   1. Usuário seleciona a opção "Gerenciar Reservas".  
   2. Sistema exibe uma lista de reservas existentes (se aplicável).  
   3. Usuário opta por criar, consultar, editar ou cancelar uma reserva.  
