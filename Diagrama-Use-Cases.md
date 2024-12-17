@@ -1,7 +1,5 @@
 
-
-![Alt text](https://github.com/user-attachments/assets/46c90c20-cfca-4d84-b324-8060c756ab3a)
-
+![Alt text](https://github.com/user-attachments/assets/68892ce4-3fab-4606-9914-c19b59f574d5)
 
 
 # Casos de Uso
@@ -27,15 +25,29 @@
 - **Ator Principal:** Gestor, Funcionário.
 - **Cenário de Sucesso Principal:**
   1. Usuário seleciona a opção "Gerenciar Reservas".  
-  2. Sistema exibe uma lista de reservas existentes (se aplicável).  
-  3. Usuário opta por criar, consultar, editar ou cancelar uma reserva.  
+  2. Sistema exibe uma lista de reservas existentes.  
+  3. Usuário opta por criar, editar ou cancelar uma reserva.  
   4. Sistema apresenta opções de busca e filtros para encontrar reservas (datas, quartos, etc.).  
   5. Usuário seleciona os critérios de busca e realiza a busca.  
   6. Sistema apresenta resultados da busca.  
   7. Usuário realiza a ação desejada (criação, consulta, edição, cancelamento).  
-  8. Sistema atualiza a lista de reservas e exibe mensagem de sucesso.  
+  8. Sistema atualiza a lista de reservas e exibe mensagem de sucesso.
 
-## 3. Consultar Manutenção
+- **3a:Confirmar Pedido de Reserva**  
+    1. Usuário opta por Consultar Pedidos de Reserva.
+    2. Usuário confirma pedido.
+    3. Sistema atualiza a lista de reservas e lista de pedidos e exibe mensagem de sucesso.
+
+- **3b:Negar Pedido de Reserva** 
+    1. Usuário opta por Consultar Pedidos de Reserva.
+    2. Usuário recusa pedido.
+    3. Sistema atualiza a lista de pedidos e exibe mensagem de sucesso;
+
+
+
+    
+
+## 3. Consultar/Registar Manutenção
 - **Ator Principal:** Funcionário, Gestor  
 - **Cenário de Sucesso Principal:**  
   1. Usuário seleciona a opção "Consultar Manutenção".  
@@ -53,16 +65,8 @@
   3. Usuário preenche o formulário e confirma o registro.  
   4. Sistema registra a ocorrência no histórico do hóspede e exibe mensagem de sucesso.  
 
-## 5. Confirmar Reserva
-- **Ator Principal:** Gestor, Funcionário  
-- **Cenário de Sucesso Principal:**  
-  1. Usuário seleciona a opção "Confirmar Reserva".  
-  2. Sistema apresenta uma lista de reservas pendentes de confirmação.  
-  3. Usuário seleciona a reserva para confirmação.  
-  4. Sistema confirma a reserva e envia notificação ao hóspede (se aplicável).  
-  5. Sistema atualiza o status da reserva e exibe mensagem de sucesso.  
 
-## 6. Cancelar Reserva
+## 5. Cancelar Reserva
 - **Ator Principal:** Hóspede  
 - **Cenário de Sucesso Principal:**  
   1. Hóspede seleciona a opção "Cancelar Reserva".  
@@ -70,10 +74,9 @@
   3. Hóspede seleciona a reserva que deseja cancelar.  
   4. Sistema solicita confirmação do cancelamento.  
   5. Hóspede confirma o cancelamento.  
-  6. Sistema cancela a reserva e notifica o gestor/funcionário (se aplicável).  
-  7. Sistema exibe mensagem de sucesso.  
+  6. Sistema exibe mensagem de sucesso.  
 
-## 7. Pedido de Reserva
+## 6. Pedido de Reserva
 - **Ator Principal:** Hóspede  
 - **Cenário de Sucesso Principal:**  
   1. Hóspede seleciona a opção "Pedido de Reserva".  
@@ -81,18 +84,23 @@
   3. Hóspede seleciona os critérios de busca e realiza a busca.  
   4. Sistema apresenta resultados da busca.  
   5. Hóspede seleciona o quarto desejado e preenche os dados da reserva (datas, número de hóspedes, etc.).  
-  6. Sistema registra o pedido de reserva e envia notificação ao gestor/funcionário.  
+  6. Sistema registra o pedido de reserva e envia notificação para o sistema.  
   7. Sistema exibe mensagem de sucesso.  
 
-## 8. Avaliações Hóspedes
+## 7. Avaliações Hóspedes
 - **Ator Principal:** Hóspede  
 - **Cenário de Sucesso Principal:**  
-  1. Hóspede seleciona a opção "Avaliações Hóspedes".  
+  1. Hóspede seleciona a opção "Avaliações Hóspedes" apos ate um mês de fim da sua estadia.  
   2. Sistema apresenta a lista de estadias do hóspede.  
   3. Hóspede seleciona a estadia que deseja avaliar.  
   4. Sistema apresenta formulário de avaliação (pontuação, comentários).  
   5. Hóspede preenche o formulário e envia a avaliação.  
   6. Sistema registra a avaliação e exibe mensagem de sucesso.  
+
+- **1a:Nao há avaliação**  
+    1. Hospede não seleciona a opção ou não procede a avaliação dentro do tempo permitido.
+    2. Sistema registra que não houve avaliação.
+    3. Sistema remove opção de avaliação.
 
 ## 9. Histórico Hóspede
 - **Ator Principal:** Gestor, Funcionário, Hóspede  
