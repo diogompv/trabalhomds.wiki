@@ -38,26 +38,19 @@
 - Registrar hóspedes com seus dados pessoais.
 - Manter histórico de reservas, ocorrências e avaliações.
 
-### Autenticação e Controle de Acesso
-- Implementar autenticação para diferenciar gestores, funcionários e hóspedes.
-- Garantir acesso controlado às operações com base no tipo de utilizador.
-
 ## Não Funcionais
 
-### Performance
-- Capacidade de lidar com até 1.000 operações simultâneas.
-- Garantir tempos de resposta inferiores a 2 segundos.
+### Performance:
+ Suporte para múltiplas operações simultâneas com tempos de resposta rápidos.
 
-### Segurança
-- Utilizar protocolos seguros para transmissão de dados (HTTPS).
-- Proteger dados sensíveis dos hóspedes (ex.: encriptação de informações pessoais).
+### Segurança:
+ Uso de protocolos seguros e proteção de dados sensíveis.
 
-### Escalabilidade
-- Projetar o sistema para suportar o aumento do número de quartos, reservas e hóspedes.
+### Escalabilidade: 
+ Capacidade de expansão para atender ao crescimento da demanda.
 
-### Confiabilidade
-- Garantir a integridade das reservas mesmo em situações de falha do sistema.
+### Confiabilidade:
+ Manutenção da integridade e consistência das operações mesmo em caso de falhas.
 
-### Usabilidade
-- Interface simples e intuitiva para cada tipo de utilizador.
-- Documentação clara sobre o uso do sistema.
+### Usabilidade: 
+ Interface acessível e documentação bem estruturada.
