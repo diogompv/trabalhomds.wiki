@@ -83,7 +83,7 @@
   2. Sistema apresenta opções de busca e filtros para encontrar quartos disponíveis.  
   3. Hóspede seleciona os critérios de busca e realiza a busca.  
   4. Sistema apresenta resultados da busca.  
-  5. Hóspede seleciona o quarto desejado e preenche os dados da reserva (datas, número de hóspedes, etc.).  
+  5. Hóspede seleciona o quarto desejado e preenche os dados da reserva (datas, número de hóspedes, etc).  
   6. Sistema registra o pedido de reserva e envia notificação para o sistema.  
   7. Sistema exibe mensagem de sucesso.  
 
