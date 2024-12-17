@@ -16,6 +16,7 @@
   - Banheiros
   - Varanda
 
+
 ### Gestão de Manutenção
 - Listar quartos que precisam de manutenção.
 - Registrar manutenções realizadas, incluindo detalhes como tipo de manutenção e data.
