@@ -41,17 +41,17 @@
 
 ## Não Funcionais
 
-### Performance:
+### 1-Performance:
  Suporte para múltiplas operações simultâneas com tempos de resposta rápidos.
 
-### Segurança:
+### 2-Segurança:
  Uso de protocolos seguros e proteção de dados sensíveis.
 
-### Escalabilidade: 
+### 3-Escalabilidade: 
  Capacidade de expansão para atender ao crescimento da demanda.
 
-### Confiabilidade:
+### 4-Confiabilidade:
  Manutenção da integridade e consistência das operações mesmo em caso de falhas.
 
-### Usabilidade: 
+### 5-Usabilidade: 
  Interface acessível e documentação bem estruturada.
