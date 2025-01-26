@@ -2,7 +2,7 @@
 
 ## Funcionais
 
-### Gestão de Quartos
+### 1-Gestão de Quartos
 - Gerenciar quartos:
   - Criar 
   - Ver 
@@ -17,25 +17,25 @@
   - Varanda
 
 
-### Gestão de Manutenção
+### 2-Gestão de Manutenção
 - Listar quartos que precisam de manutenção.
 - Registrar manutenções realizadas, incluindo detalhes como tipo de manutenção e data.
 
-### Gestão de Reservas
+### 3-Gestão de Reservas
 - Registrar reservas, associando hóspedes e quartos.
 - Sugerir quartos para reservas com base em critérios (datas, tipologia, capacidade).
 - Confirmar reservas feitas por hóspedes.
 - Cancelar reservas.
 
-### Gestão de Ocorrências
+### 4-Gestão de Ocorrências
 - Registrar ocorrências durante as estadias (ex.: queixas, comportamentos inadequados).
 - Associar ocorrências ao histórico de hóspedes.
 
-### Gestão de Avaliações
+### 5-Gestão de Avaliações
 - Permitir que os hóspedes registrem avaliações da estadia até 1 mês após o final.
 - Associar as avaliações ao histórico de reservas.
 
-### Gestão de Hóspedes
+### 6-Gestão de Hóspedes
 - Registrar hóspedes com seus dados pessoais.
 - Manter histórico de reservas, ocorrências e avaliações.
 
